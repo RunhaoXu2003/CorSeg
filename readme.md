@@ -357,6 +357,7 @@ MedArxiv:
 
 - **MedNeXt:** Roy, S., et al. "MedNeXt: Transformer-driven Scaling of ConvNets for Medical Image Segmentation." *MICCAI 2023*.
 - **MONAI:** The MONAI Consortium. "MONAI: Medical Open Network for AI." [https://monai.io/](https://monai.io/)
+- mail: xurunhao2003@qq.com
 
 ---
 
